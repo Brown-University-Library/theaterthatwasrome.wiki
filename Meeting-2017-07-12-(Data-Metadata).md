@@ -8,21 +8,21 @@ In the system we also create new information about people who are related to the
 
 This summer, as in other summers, the faculty member who owns this project, Evie Lincoln (Art History) is working intensively on the project. She has indicated a number of issues that she finds problematic in working on the project. Some of these are related to the TTWR project (CDS problems), some derive from metadata issues, and some are BDR related. I'd like to try and find a way to reduce pain points for all those involved. Attempt at categorization follows:
 
-## BDR metadata
-Many of these materials are not part of the Brown collection, and metadata has been added by Ann C/her team, often by finding a record elsewhere. Evie finds that these are not accurate or have small details that aren't accurate. 
-* It would be great if we could work on a way to have her submit what she considers proper cataloging as an object is going into the BDR if it's a TTWR item. Involving her someway (and documenting the involvement) would throw some responsibility on her.
-* There are also existing records that may have typos or other infelicities. Ann has set up a spreadsheet in which Evie notes BDR objects and desired corrections. Ann is also very busy. Can we set up a way to work on these on a regular basis, perhaps by delegating to Christiane, so they progress. This has worked well in the past. [I suggest weekly for the next 2 weeks, with a followup meeting with Evie and me) and then biweekly. There will be larger issues that need to be discussed with Ann. 
+## BDR metadata (partial list)
+Many of these materials are not part of the Brown collection, so metadata has been added by Ann C/her team, often by finding a record elsewhere. Evie finds that these are not accurate or have small details that aren't accurate. 
+* It would be great if we could work on a way to have her submit what she considers proper cataloging as an object is going into the BDR if it's a TTWR item. Involving her some way (and documenting the involvement) would throw more responsibility on her.
+* There are existing records that may have typos or other infelicities. Ann has set up a spreadsheet in which Evie notes BDR objects and desired corrections. However, Ann is very busy. Can we set up a way to work on these on a regular basis, perhaps by delegating to Christiane, to make progress. This has worked well in the past. [I suggest weekly for the next 2 weeks, with a followup meeting with Evie and me) and then biweekly. We anticipate that there will be some larger issues that would need more discussion. 
 * Volume numbers - Some of the  multivolume books are either catalogued without volume numbers or with volume numbers that aren't numbers (Primo, Secundo, Terzio, Quattro (sp)) so they don't sort properly. 
 * Inconsistent metadata has odd results sometimes - one book was given two genres -- `etchings(print)` and `book` which causes it to appear as a print, not a book.
+* Authorities, for ex. ULAN names.
 
 ## BDR data
 Some prints have been photographed with only one image and some with front/back or two almost identical copies of the front. This latter is strange, and would ideally not appear. The latter is an inconsistency. It would be great to only have one image, but if for some reason the BDR wants two, TTWR would like to only show one in the image viewer. 
 
 ## Annotation MODS and metadata interactions
-We decided at an earlier point in time to use the BDR for storing the user created annotations. This has caused several practical stumbling blocks
-[* Need to go through BDR personnel to delete annotations (not terrible)
-* Need to go through BDR personnel to change features of annotations - 
-* MODS not necessarily the right choice, although we were using it historically
+We want to be able to blend people and roles between the TTWR MODS and the BDR MODS. 
+
+
 
 
 
