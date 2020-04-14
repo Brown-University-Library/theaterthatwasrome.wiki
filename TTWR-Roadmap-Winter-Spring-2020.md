@@ -1,5 +1,5 @@
 ## Summary
-_Theater that was Rome_ is hybrid project, drawing on materials from 2 main sources:
+_Theater that was Rome_ ( https://library.brown.edu/projects/rome/ )is hybrid project, drawing on materials from 2 main sources:
 1. Documents in the BDR - some are part of Brown's Special Collections, others are digitized books and prints that are owned by Vincent Buonanno.
 1. Annotations, essays, biographies and other enhancements added by the researchers. 
 
